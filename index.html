@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clase 34: "En Italia, se hace así..." - Pasaporte Italiano</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f2f5;
+            color: #333;
+            line-height: 1.7;
+        }
+        .header-gradient {
+            background: linear-gradient(90deg, #008C45 0%, #F4F5F0 50%, #CD212A 100%);
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+        th, td {
+            border: 1px solid #e5e7eb;
+            padding: 12px;
+            text-align: left;
+            vertical-align: middle;
+        }
+        th {
+            background-color: #008C45;
+            color: white;
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 0.75rem;
+            letter-spacing: 0.05em;
+        }
+        tr:nth-child(even) {
+            background-color: #f9fafb;
+        }
+        .ipa {
+            font-family: monospace;
+            color: #3498db;
+            font-weight: bold;
+        }
+        .pronuncia-guia {
+            font-style: italic;
+            color: #666;
+            font-size: 0.85em;
+            display: block;
+        }
+        .audio-btn {
+            background: none;
+            border: none;
+            cursor: pointer;
+            font-size: 1.2em;
+            color: #3498db;
+            transition: transform 0.2s;
+            padding: 2px;
+            display: inline-flex;
+            align-items: center;
+        }
+        .audio-btn:hover {
+            transform: scale(1.2);
+        }
+        .nota-gramatical, .bloco-cultural {
+            background: #fdfbeA;
+            border-left: 5px solid #008C45;
+            padding: 20px;
+            margin: 25px 0;
+            border-radius: 0 8px 8px 0;
+        }
+        .nota-dica {
+            background: #fff0f1;
+            border-left: 5px solid #CD212A;
+            padding: 20px;
+            margin: 25px 0;
+            border-radius: 0 8px 8px 0;
+        }
+        .gabarito-oculto {
+            background-color: #b21b22;
+            color: #b21b22;
+            border-radius: 4px;
+            padding: 2px 6px;
+            font-weight: bold;
+            transition: all 0.3s;
+            cursor: pointer;
+            user-select: none;
+        }
+        .gabarito-oculto:hover {
+            background-color: #fff0f1;
+            color: #b21b22;
+        }
+        .gabarito-section {
+            background-color: #fff8e1;
+            border: 1px solid #ffecb3;
+            padding: 20px;
+            margin-top: 40px;
+            border-radius: 8px;
+        }
+        .traduccion-pequena {
+            font-size: 0.8em;
+            color: #666;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+
+    <!-- BOTÓN VOLVER -->
+    <div class="max-w-6xl mx-auto mb-6">
+        <a href="https://espaco-liberdade.github.io/ESP-ITA" class="inline-flex items-center text-[#3498db] font-semibold hover:underline">
+            ← Volver al Menú
+        </a>
+    </div>
+
+    <!-- TÍTULO PRINCIPAL -->
+    <header class="max-w-6xl mx-auto mb-10 text-center">
+        <div class="header-gradient p-1 rounded-lg shadow-lg">
+            <div class="bg-white p-6 rounded-md">
+                <h1 class="text-3xl md:text-4xl font-bold text-gray-800 uppercase tracking-tight">
+                    📘 Clase 34: "En Italia, se hace así..." 🇮🇹<br>
+                    <span class="text-2xl text-gray-500 font-normal">(In Italia, si fa così...)</span>
+                </h1>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto space-y-12">
+        
+        <!-- 1. INTRODUCCIÓN -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6">1. Introducción</h2>
+            <div class="space-y-4 text-gray-700 leading-relaxed text-justify">
+                <p><em>¡Ciao!</em> Bienvenido/a a la clase 34. Toda cultura tiene sus reglas, escritas y no escritas. Para hablar sobre leyes, costumbres y hábitos generales, el italiano usa una estructura muy elegante y común: la <strong>forma impersonal con "si"</strong>.</p>
+                <p>Es nuestro equivalente a "se dice", "se hace" o cuando usamos "uno" de forma genérica. Dominar el "si impersonale" es una marca de fluidez, ya que te permite hablar sobre generalidades, dar instrucciones y describir costumbres de una forma que es omnipresente en el habla y la escritura italianas. <em>¿Allora, siete pronti a scoprire come si vive in Italia? <span class="traduccion-pequena">(Entonces, ¿estáis listos para descubrir cómo se vive en Italia?)</span></em></p>
+            </div>
+        </section>
+
+        <!-- 2. VOCABULARIO CLAVE -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 text-center md:text-left">2. Vocabulario clave: Leyes y Costumbres</h2>
+            <div class="overflow-x-auto">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Italiano + Audio</th>
+                            <th>Traducción / Pronunciación</th>
+                            <th>Italiano + Audio</th>
+                            <th>Traducción / Pronunciación</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">La legge <button class="audio-btn" onclick="playAudio('La legge')">🔊</button></div></td>
+                            <td>La ley<br><span class="ipa">/la ˈled.dʒe/</span><br><span class="pronuncia-guia">(La LÉ-dje)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">Il dovere <button class="audio-btn" onclick="playAudio('Il dovere')">🔊</button></div></td>
+                            <td>El deber<br><span class="ipa">/il doˈve.re/</span><br><span class="pronuncia-guia">(Il do-VÊ-re)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">La regola <button class="audio-btn" onclick="playAudio('La regola')">🔊</button></div></td>
+                            <td>La regla<br><span class="ipa">/la ˈrɛ.ɡo.la/</span><br><span class="pronuncia-guia">(La RÉ-go-la)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">Il diritto <button class="audio-btn" onclick="playAudio('Il diritto')">🔊</button></div></td>
+                            <td>El derecho<br><span class="ipa">/il diˈrit.to/</span><br><span class="pronuncia-guia">(Il di-RÍT-to)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">Il costume / L'usanza <button class="audio-btn" onclick="playAudio('Il costume Lusanza')">🔊</button></div></td>
+                            <td>La costumbre<br><span class="ipa">/il koˈstu.me/, /luˈzan.tsa/</span><br><span class="pronuncia-guia">(Il cos-TÚ-me / Lu-ZÁN-tsa)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">Permesso / Vietato <button class="audio-btn" onclick="playAudio('Permesso Vietato')">🔊</button></div></td>
+                            <td>Permitido / Prohibido<br><span class="ipa">/perˈmes.so/, /vjeˈta.to/</span><br><span class="pronuncia-guia">(Per-MÉS-so / Vie-TÁ-to)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">La tradizione <button class="audio-btn" onclick="playAudio('La tradizione')">🔊</button></div></td>
+                            <td>La tradición<br><span class="ipa">/la tra.ditˈtsjo.ne/</span><br><span class="pronuncia-guia">(La tra-di-TSIÔ-ne)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">Obbligatorio <button class="audio-btn" onclick="playAudio('Obbligatorio')">🔊</button></div></td>
+                            <td>Obligatorio<br><span class="ipa">/ob.bli.ɡaˈtɔ.rjo/</span><br><span class="pronuncia-guia">(Ob-bli-ga-TÓ-rio)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">La società <button class="audio-btn" onclick="playAudio('La società')">🔊</button></div></td>
+                            <td>La sociedad<br><span class="ipa">/la so.tʃeˈta/</span><br><span class="pronuncia-guia">(La so-tche-TÁ)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">Facoltativo <button class="audio-btn" onclick="playAudio('Facoltativo')">🔊</button></div></td>
+                            <td>Opcional / Facultativo<br><span class="ipa">/fa.kol.taˈti.vo/</span><br><span class="pronuncia-guia">(Fa-col-ta-TÍ-vo)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">Il cittadino <button class="audio-btn" onclick="playAudio('Il cittadino')">🔊</button></div></td>
+                            <td>El ciudadano<br><span class="ipa">/il tʃit.taˈdi.no/</span><br><span class="pronuncia-guia">(Il tchi-ta-DÍ-no)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">La multa / La sanzione <button class="audio-btn" onclick="playAudio('La multa La sanzione')">🔊</button></div></td>
+                            <td>La multa / La sanción<br><span class="ipa">/la ˈmul.ta/, /la sanˈtsjo.ne/</span><br><span class="pronuncia-guia">(La MÚL-ta / La san-TSIÔ-ne)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">Il governo <button class="audio-btn" onclick="playAudio('Il governo')">🔊</button></div></td>
+                            <td>El gobierno<br><span class="ipa">/il ɡoˈvɛr.no/</span><br><span class="pronuncia-guia">(Il go-VÉR-no)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">Rispettare <button class="audio-btn" onclick="playAudio('Rispettare')">🔊</button></div></td>
+                            <td>Respetar<br><span class="ipa">/ri.spetˈta.re/</span><br><span class="pronuncia-guia">(Ris-pet-TÁ-re)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">La burocrazia <button class="audio-btn" onclick="playAudio('La burocrazia')">🔊</button></div></td>
+                            <td>La burocracia<br><span class="ipa">/la bu.ro.kratˈtsi.a/</span><br><span class="pronuncia-guia">(La bu-ro-cra-TSÍ-a)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">Proibire <button class="audio-btn" onclick="playAudio('Proibire')">🔊</button></div></td>
+                            <td>Prohibir<br><span class="ipa">/pro.iˈbi.re/</span><br><span class="pronuncia-guia">(Pro-i-BÍ-re)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">Il documento <button class="audio-btn" onclick="playAudio('Il documento')">🔊</button></div></td>
+                            <td>El documento<br><span class="ipa">/il do.kuˈmen.to/</span><br><span class="pronuncia-guia">(Il do-cu-MÊN-to)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">Essere solito <button class="audio-btn" onclick="playAudio('Essere solito')">🔊</button></div></td>
+                            <td>Soler / Tener la costumbre<br><span class="ipa">/ˈɛs.se.re ˈsɔ.li.to/</span><br><span class="pronuncia-guia">(ÉS-se-re SÓ-li-to)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">La firma <button class="audio-btn" onclick="playAudio('La firma')">🔊</button></div></td>
+                            <td>La firma<br><span class="ipa">/la ˈfir.ma/</span><br><span class="pronuncia-guia">(La FÍR-ma)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">Tipico <button class="audio-btn" onclick="playAudio('Tipico')">🔊</button></div></td>
+                            <td>Típico<br><span class="ipa">/ˈti.pi.ko/</span><br><span class="pronuncia-guia">(TÍ-pi-co)</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 3. GRAMÁTICA ESENCIAL -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 uppercase">3. Gramática Esencial</h2>
+            
+            <div class="nota-gramatical">
+                <h4 class="font-bold text-lg mb-4 text-[#005a2c]">💡 La Forma Impersonale con SI</h4>
+                <p class="mb-4">La forma impersonal se usa para hacer afirmaciones generales, describir costumbres o dar reglas sin un sujeto específico. Es el equivalente a nuestro "se" pasivo reflejo o impersonal ("se venden casas", "se dice que...").</p>
+                
+                <h5 class="font-bold mb-2">¿Cómo se forma el "Si Impersonale"?</h5>
+                <p class="mb-4 text-sm">La estructura es simple: <strong>SI + Verbo en 3ª persona</strong>. La persona del verbo (singular o plural) depende del tipo de verbo.</p>
+                <div class="overflow-x-auto mb-6">
+                    <table class="text-sm">
+                        <thead><tr><th>Tipo de Verbo</th><th>Regla</th><th>Ejemplo + Audio</th></tr></thead>
+                        <tbody>
+                            <tr>
+                                <td>Verbo <strong>intransitivo</strong> (sin objeto directo)</td>
+                                <td>El verbo va siempre en <strong>3ª persona del singular</strong>.</td>
+                                <td><em>In Italia <strong>si mangia</strong> bene.</em> <button class="audio-btn" onclick="playAudio('In Italia si mangia bene.')">🔊</button> <span class="traduccion-pequena">(En Italia se come bien.)</span><br> <em>D'estate <strong>si va</strong> spesso al mare.</em> <button class="audio-btn" onclick="playAudio('Destate si va spesso al mare.')">🔊</button> <span class="traduccion-pequena">(En verano se va a menudo al mar.)</span></td>
+                            </tr>
+                            <tr>
+                                <td>Verbo <strong>transitivo</strong> (con objeto directo)</td>
+                                <td>El verbo <strong>concuerda con el objeto</strong>: 3ª singular si el objeto es singular; 3ª plural si el objeto es plural.</td>
+                                <td><em>In questo negozio <strong>si vende il pane</strong>.</em> <button class="audio-btn" onclick="playAudio('In questo negozio si vende il pane.')">🔊</button> <span class="traduccion-pequena">(En esta tienda se vende pan.)</span><br> <em>In Italia <strong>si mangiano gli spaghetti</strong>.</em> <button class="audio-btn" onclick="playAudio('In Italia si mangiano gli spaghetti.')">🔊</button> <span class="traduccion-pequena">(En Italia se comen espaguetis.)</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h5 class="font-bold mb-2">El Impersonal con Verbos Reflexivos: `CI SI`</h5>
+                <p class="mb-4 text-sm">¿Qué pasa cuando queremos usar un verbo que ya es reflexivo (como <em>alzarsi</em>) en forma impersonal? Para evitar la repetición "si si", el primer "si" impersonal se transforma en <strong>CI</strong>.</p>
+                <p class="mb-4 font-mono bg-gray-50 p-1 rounded inline-block text-sm">Fórmula: CI + SI + Verbo Reflexivo Conjugado</p>
+                <div class="overflow-x-auto mb-6">
+                    <table class="text-sm">
+                        <thead><tr><th>Ejemplo + Audio</th><th>Análisis</th></tr></thead>
+                        <tbody>
+                            <tr><td><em>La domenica <strong>ci si sveglia</strong> tardi.</em> <button class="audio-btn" onclick="playAudio('La domenica ci si sveglia tardi.')">🔊</button></td><td>De `si svegliarsi` -> `si si sveglia` -> <strong>ci si sveglia</strong> (El domingo, uno se despierta tarde.)</td></tr>
+                            <tr><td><em>Dopo una grande mangiata, <strong>ci si sente</strong> pesanti.</em> <button class="audio-btn" onclick="playAudio('Dopo una grande mangiata, ci si sente pesanti.')">🔊</button></td><td>De `si sentirsi` -> `si si sente` -> <strong>ci si sente</strong> (Después de una gran comida, uno se siente pesado.)</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h5 class="font-bold mb-2">El Impersonal en los Tiempos Compuestos (ej: Passato Prossimo)</h5>
+                <p class="text-sm">En los tiempos compuestos, el auxiliar es siempre <strong>ESSERE</strong>, y el participio pasado generalmente termina en <strong>-i</strong> (plural).</p>
+                <ul class="list-disc list-inside text-sm space-y-1">
+                    <li>Ieri <strong>si è mangiato</strong> molto bene. (Verbo intransitivo -> `è + -o`)</li>
+                    <li><strong>Si sono mangiati</strong> gli spaghetti. (Verbo transitivo con obj. plural -> `sono + -i`)</li>
+                    <li>Dopo la festa, <strong>ci si è divertiti</strong> molto. (Verbo reflexivo -> `ci si è + -i`)</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- 4. FRASES ESENCIALES (3 COLUMNAS - 40 FRASES) -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 uppercase">4. Frases Esenciales para el Día a Día</h2>
+            <div class="overflow-x-auto">
+                <table class="text-sm">
+                    <thead>
+                        <tr>
+                            <th>ITALIANO + ÁUDIO</th>
+                            <th>TRANSCRIÇÃO IPA + SIMPLIFICADA</th>
+                            <th>TRADUCCIÓN</th>
+                        </tr>
+                    </thead>
+                    <tbody id="phrases-container">
+                        <script>
+                            const aula34Phrases = [
+                                ["In Italia si mangia molto bene.", "/in iˈta.lja si ˈman.dʒa ˈmol.to ˈbɛ.ne/", "(In i-TÁ-lia si MÁN-dja MÓL-to BÉ-ne)", "En Italia se come muy bien."],
+                                ["D'estate si va spesso al mare.", "/deˈsta.te si va ˈspes.so al ˈma.re/", "(Des-TÁ-te si vá SPÉS-so al MÁ-re)", "En verano se va a menudo al mar."],
+                                ["A che ora si cena di solito?", "/a ke ˈo.ra si ˈtʃe.na di ˈsɔ.li.to/", "(A ke Ô-ra si TCHÊ-na di SÓ-li-to?)", "¿A qué hora se cena normalmente?"],
+                                ["Qui si vendono i biglietti dell'autobus.", "/kwi si ˈvɛn.do.no i biʎˈʎet.ti delˈlau.to.bus/", "(Cuí si VÊN-do-no i bi-LHÉT-ti del-LÁU-to-bus)", "Aquí se venden billetes de autobús."],
+                                ["In questo ristorante si mangiano delle ottime lasagne.", "/in ˈkwe.sto ri.stoˈran.te si ˈman.dʒa.no ˈdel.le ˈɔt.ti.me laˈzaɲ.ɲe/", "(In QUÊS-to ris-to-RÁN-te si MÁN-dja-no DÉL-le ÓT-ti-me la-ZÁ-nhe)", "En este restaurante se come una lasaña excelente."],
+                                ["Come si dice 'thank you' in italiano?", "/ˈko.me si ˈdi.tʃe θæŋk juː in i.taˈlja.no/", "(CÔ-me si DÍ-tche 'thank you' in i-ta-LIÁ-no?)", "¿Cómo se dice 'thank you' en italiano?"],
+                                ["Si dice 'grazie'.", "/si ˈdi.tʃe ˈɡrat.tsje/", "(Si DÍ-tche 'GRÁ-tsie')", "Se dice 'grazie'."],
+                                ["Per ottenere la cittadinanza, si devono presentare molti documenti.", "/per ot.teˈne.re la tʃit.ta.diˈnan.tsa si ˈde.vo.no pre.zenˈta.re ˈmol.ti do.kuˈmen.ti/", "(Per ot-te-NÊ-re la tchi-ta-di-NÁN-tsa, si DÊ-vo-no pre-zen-TÁ-re MÓL-ti do-cu-MÊN-ti)", "Para obtener la ciudadanía, se deben presentar muchos documentos."],
+                                ["Non si può fumare nei luoghi chiusi.", "/non si ˈpwɔ fuˈma.re nei ˈlwɔ.ɡi ˈkju.zi/", "(Non si puó fu-MÁ-re nei LUÔ-gui QUIÚ-zi)", "No se puede fumar en lugares cerrados."],
+                                ["In Italia, ci si saluta sempre quando si entra in un negozio.", "/in iˈta.lja tʃi si saˈlu.ta ˈsɛm.pre ˈkwan.do si ˈen.tra in un neˈɡɔt.tsjo/", "(In i-TÁ-lia, tchi si sa-LÚ-ta SÊM-pre QUÁN-do si ÊN-tra in um ne-GÓ-tsio)", "En Italia, siempre se saluda al entrar en una tienda."],
+                                ["Dopo una certa ora, non si trova più pane fresco.", "/ˈdɔ.po ˈu.na ˈtʃɛr.ta ˈo.ra non si ˈtrɔ.va ˈpju ˈpa.ne ˈfre.sko/", "(DÔ-po Ú-na TCHÉR-ta Ô-ra, non si TRÓ-va piú PÁ-ne FRÊS-co)", "Después de cierta hora, ya no se encuentra pan fresco."],
+                                ["Quando si è stanchi, è difficile concentrarsi.", "/ˈkwan.do si ɛ ˈstaŋ.ki ɛ difˈfi.tʃi.le kon.tʃenˈtrar.si/", "(QUÁN-do si é STÁN-qui, é dif-FÍ-tchi-le con-tchen-TRÁR-si)", "Cuando uno está cansado, es difícil concentrarse."],
+                                ["In questo paese, si vive con molta calma.", "/in ˈkwe.sto paˈe.ze si ˈvi.ve kon ˈmol.ta ˈkal.ma/", "(In QUÊS-to pa-Ê-ze, si VÍ-ve con MÓL-ta CÁL-ma)", "En este pueblo, se vive con mucha calma."],
+                                ["Si dice che domani pioverà.", "/si ˈdi.tʃe ke doˈma.ni pjo.veˈra/", "(Si DÍ-tche ke do-MÁ-ni pio-ve-RÁ)", "Se dice que mañana lloverá."],
+                                ["Per questa ricetta, si usano solo ingredienti freschi.", "/per ˈkwe.sta riˈtʃɛt.ta si ˈu.za.no ˈso.lo in.ɡreˈdjɛn.ti ˈfre.ski/", "(Per QUÊS-ta ri-TCHÉT-ta, si Ú-za-no SÔ-lo in-gre-DIÊN-ti FRÊS-qui)", "Para esta receta, se usan solo ingredientes frescos."],
+                                ["In montagna ci si rilassa molto.", "/in monˈtaɲ.ɲa tʃi si riˈlas.sa ˈmol.to/", "(In mon-TÁ-nha tchi si ri-LÁS-sa MÓL-to)", "En la montaña se relaja uno mucho."],
+                                ["Dopo cena, si fa spesso una passeggiata.", "/ˈdɔ.po ˈtʃe.na si fa ˈspes.so ˈu.na pas.sedˈdʒa.ta/", "(DÔ-po TCHÊ-na, si fá SPÉS-so Ú-na pas-se-DJÁ-ta)", "Después de cenar, a menudo se da un paseo."],
+                                ["Come si arriva alla stazione?", "/ˈko.me si arˈri.va ˈal.la statˈtsjo.ne/", "(CÔ-me si ar-RÍ-va ÁL-la sta-TSIÔ-ne?)", "¿Cómo se llega a la estación?"],
+                                ["Si deve andare sempre dritto.", "/si ˈde.ve anˈda.re ˈsɛm.pre ˈdrit.to/", "(Si DÊ-ve an-DÁ-re SÊM-pre DRÍT-to)", "Se debe ir siempre recto."],
+                                ["Si dice che a Napoli si mangi la pizza migliore del mondo.", "/si ˈdi.tʃe ke a ˈna.po.li si ˈman.dʒi la ˈpit.tsa miʎˈʎo.re del ˈmon.do/", "(Si DÍ-tche ke a NÁ-po-li si MÁN-dji la PÍT-tsa mi-LHÔ-re del MÔN-do)", "Se dice que en Nápoles se come la mejor pizza del mundo."],
+                                ["Quando si viaggia, si imparano molte cose.", "/ˈkwan.do si ˈvjad.dʒa si imˈpa.ra.no ˈmol.te ˈkɔ.ze/", "(QUÁN-do si VIÁ-dja, si im-PÁ-ra-no MÓL-te CÓ-ze)", "Cuando se viaja, se aprenden muchas cosas."],
+                                ["In biblioteca non si può parlare a voce alta.", "/in bi.bljoˈtɛ.ka non si ˈpwɔ parˈla.re a ˈvo.tʃe ˈal.ta/", "(In bi-blio-TÉ-ca non si puó par-LÁ-re a VÔ-tche ÁL-ta)", "En la biblioteca no se puede hablar en voz alta."],
+                                ["Si devono rispettare le regole.", "/si ˈde.vo.no ri.spetˈta.re le ˈrɛ.ɡo.le/", "(Si DÊ-vo-no ris-pet-TÁ-re le RÉ-go-le)", "Se deben respetar las reglas."],
+                                ["Per questo lavoro, si richiede esperienza.", "/per ˈkwe.sto laˈvo.ro si riˈkjɛ.de e.speˈrjɛn.tsa/", "(Per QUÊS-to la-VÔ-ro, si ri-QUIÉ-de es-pe-RIÊN-tsa)", "Para este trabajo, se requiere experiencia."],
+                                ["A carnevale ci si maschera.", "/a kar.neˈva.le tʃi si ˈma.ske.ra/", "(A car-ne-VÁ-le, tchi si MÁS-que-ra)", "En carnaval, uno se disfraza."],
+                                ["Dopo il matrimonio, di solito ci si trasferisce.", "/ˈdɔ.po il ma.triˈmɔ.njo di ˈsɔ.li.to tʃi si tra.sfeˈri.ʃe/", "(DÔ-po il ma-tri-MÓ-nio, di SÓ-li-to tchi si tras-fe-RÍ-she)", "Después de la boda, normalmente uno se muda."],
+                                ["In Italia si beve il cappuccino solo la mattina.", "/in iˈta.lja si ˈbe.ve il kap.putˈtʃi.no ˈso.lo la matˈti.na/", "(In i-TÁ-lia si BÊ-ve il cap-pu-TCHÍ-no SÔ-lo la mat-TÍ-na)", "En Italia se bebe capuchino solo por la mañana."],
+                                ["Si cercano attori per un nuovo film.", "/si ˈtʃer.ka.no atˈto.ri per un ˈnwɔ.vo ˈfilm/", "(Si TCHÉR-ca-no at-TÔ-ri per un NUÔ-vo film)", "Se buscan actores para una nueva película."],
+                                ["Si prega di fare silenzio.", "/si ˈprɛ.ɡa di ˈfa.re siˈlɛn.tsjo/", "(Si PRÉ-ga di FÁ-re si-LÊN-tsio)", "Se ruega guardar silencio."],
+                                ["In ufficio ci si veste in modo formale.", "/in ufˈfi.tʃo tʃi si ˈvɛ.ste in ˈmɔ.do forˈma.le/", "(In uf-FÍ-tcho tchi si VÉS-te in MÓ-do for-MÁ-le)", "En la oficina uno se viste de manera formal."],
+                                ["Si può pagare con la carta di credito?", "/si ˈpwɔ paˈɡa.re kon la ˈkar.ta di ˈkrɛ.di.to/", "(Si puó pa-GÁ-re con la CÁR-ta di CRÉ-di-to?)", "¿Se puede pagar con tarjeta de crédito?"],
+                                ["In Italia si parla italiano, ovviamente.", "/in iˈta.lja si ˈpar.la i.taˈlja.no ov.vjaˈmen.te/", "(In i-TÁ-lia si PÁR-la i-ta-LIÁ-no, ov-via-MÊN-te)", "En Italia se habla italiano, obviamente."],
+                                ["Per fare il passaporto, si deve andare in questura.", "/per ˈfa.re il pas.saˈpɔr.to si ˈde.ve anˈda.re in kweˈstu.ra/", "(Per FÁ-re il pas-sa-PÓR-to, si DÊ-ve an-DÁ-re in ques-TÚ-ra)", "Para hacer el pasaporte, hay que ir a la comisaría."],
+                                ["D'inverno, in montagna, si scia.", "/dinˈvɛr.no in monˈtaɲ.ɲa si ˈʃi.a/", "(Din-VÉR-no, in mon-TÁ-nha, si SHÍ-a)", "En invierno, en la montaña, se esquía."],
+                                ["In questo periodo, si trovano funghi buonissimi.", "/in ˈkwe.sto peˈri.o.do si ˈtrɔ.va.no ˈfuŋ.ɡi bwoˈnis.si.mi/", "(In QUÊS-to pe-RÍ-o-do, si TRÓ-va-no FÚN-gui buo-NÍS-si-mi)", "En este periodo, se encuentran setas buenísimas."],
+                                ["Con la nebbia, non si vede niente.", "/kon la ˈnɛb.bja non si ˈve.de ˈnjɛn.te/", "(Con la NÉB-bia, non si VÊ-de NIÊN-te)", "Con la niebla, no se ve nada."],
+                                ["Qui si possono fare delle belle passeggiate.", "/kwi si ˈpɔs.so.no ˈfa.re ˈdel.le ˈbɛl.le pas.sedˈdʒa.te/", "(Cuí si PÓS-so-no FÁ-re DÉL-le BÉL-le pas-se-DJÁ-te)", "Aquí se pueden dar bonitos paseos."],
+                                ["Quando ci si sposa, la vita cambia.", "/ˈkwan.do tʃi si ˈspɔ.za la ˈvi.ta ˈkam.bja/", "(QUÁN-do tchi si SPÓ-za, la VÍ-ta CÁM-bia)", "Cuando uno se casa, la vida cambia."],
+                                ["Si capisce subito che sei straniero.", "/si kaˈpi.ʃe ˈsu.bi.to ke ˈsɛi straˈnjɛ.ro/", "(Si ca-PÍ-she SÚ-bi-to ke séi stra-NIÉ-ro)", "Se entiende enseguida que eres extranjero."],
+                                ["In Italia, si è molto legati alla famiglia.", "/in iˈta.lja si ɛ ˈmol.to leˈɡa.ti ˈal.la faˈmiʎ.ʎa/", "(In i-TÁ-lia, si é MÓL-to le-GÁ-ti ÁL-la fa-MÍ-lha)", "En Italia, se está muy unido a la familia."]
+                            ];
+
+                            const phraseTbody = document.getElementById('phrases-container');
+                            aula34Phrases.forEach((p, i) => {
+                                const row = document.createElement('tr');
+                                row.innerHTML = `
+                                    <td class="font-medium">
+                                        <div class="flex items-center gap-2">
+                                            <span>${i+1}. ${p[0]}</span>
+                                            <button class="audio-btn" onclick="playAudio('${p[0]}')">🔊</button>
+                                        </div>
+                                    </td>
+                                    <td>
+                                        <span class="ipa">${p[1]}</span>
+                                        <span class="pronuncia-guia">${p[2]}</span>
+                                    </td>
+                                    <td class="text-gray-600 text-sm">${p[3]}</td>
+                                `;
+                                phraseTbody.appendChild(row);
+                            });
+                        </script>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 5. TEXTO PARA ANÁLISIS -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 text-center md:text-left">5. Texto para Análisis: Il Rito dell'Aperitivo</h2>
+            <div class="space-y-4 text-gray-700 leading-relaxed text-justify text-sm">
+                <p><strong>Lectura en Italiano:</strong></p>
+                <p class="bg-gray-50 p-4 rounded-lg italic border-l-4 border-[#008C45]">
+                    Una delle tradizioni sociali più amate in Italia è l'aperitivo. Non si tratta solo di bere qualcosa prima di cena. È un vero e proprio rito. Di solito, si fa tra le sei e le nove di sera. Ci si incontra con gli amici in un bar e si ordina da bere, per esempio uno spritz o un bicchiere di prosecco. Insieme alla bevanda, il bar offre degli stuzzichini. A volte si tratta di semplici patatine e olive, ma in molti locali si trovano dei ricchi buffet con pasta, pizza e molte altre cose. Si chiacchiera, si ride e ci si rilassa dopo una giornata di lavoro. È un'abitudine che è diventata molto popolare soprattutto al Nord Italia, ma oggi la si trova ovunque. Si dice che l'aperitivo sia il modo migliore per concludere la giornata e iniziare la serata.
+                </p>
+                <div class="mt-6">
+                    <p class="font-bold">Pregunta: ¿Qué se hace típicamente durante un aperitivo en Italia?</p>
+                    <ol class="list-[upper-alpha] list-inside mt-2 space-y-1">
+                        <li>Se cena con una comida completa de tres platos.</li>
+                        <li>Se bebe algo en compañía y se comen aperitivos ofrecidos por el bar.</li>
+                        <li>Se bebe un café muy rápido en la barra antes de ir a casa.</li>
+                    </ol>
+                    <p class="mt-4"><strong>Respuesta:</strong> <span class="gabarito-oculto">Respuesta correcta: B</span></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. EJERCICIOS DE FIJACIÓN -->
+        <section class="bg-[#f4f9ff] p-6 md:p-8 rounded-xl border border-[#d1e3ff]">
+            <h2 class="text-2xl font-bold text-[#005a2c] mb-6 flex items-center uppercase">📝 6. Ejercicios de Fijación</h2>
+            <ol class="space-y-6">
+                <li>1. Transforma la frase a la forma impersonal: "(Noi) Andiamo al mare la domenica." -> <span class="gabarito-oculto">La domenica si va al mare.</span></li>
+                <li>2. Completa la frase con el verbo en forma impersonal: "In quel ristorante (mangiare) _________ ottimi piatti di pesce." -> <span class="gabarito-oculto">si mangiano</span></li>
+                <li>3. Transforma la frase a la forma impersonal usando un verbo reflexivo: "(Noi) Ci svegliamo presto." -> <span class="gabarito-oculto">Ci si sveglia presto.</span></li>
+                <li>4. Traduce al italiano: "Dicen que mañana hará calor." -> <span class="gabarito-oculto">Si dice che domani farà caldo.</span></li>
+                <li>5. Completa la frase con el verbo en forma impersonal: "Per questo lavoro, (cercare) _________ persone con esperienza." -> <span class="gabarito-oculto">si cercano</span></li>
+                <li>6. Transforma la frase a la forma impersonal: "(Noi) Dobbiamo rispettare la legge." -> <span class="gabarito-oculto">Si deve rispettare la legge.</span></li>
+                <li>7. Traduce al italiano: "¿Cómo se llega a la plaza principal?" -> <span class="gabarito-oculto">Come si arriva alla piazza principale?</span></li>
+                <li>8. Completa la frase con el verbo en forma impersonal en Passato Prossimo: "Ieri sera (bere) _________ troppo." -> <span class="gabarito-oculto">si è bevuto</span></li>
+                <li>9. Transforma la frase a la forma impersonal usando un verbo reflexivo: "In Italia (vestirsi) _________ con eleganza." -> <span class="gabarito-oculto">In Italia ci si veste con eleganza.</span></li>
+                <li>10. Traduce al italiano: "No se puede entrar sin entrada." -> <span class="gabarito-oculto">Non si può entrare senza biglietto.</span></li>
+            </ol>
+        </section>
+
+        <!-- 7. SISTEMA DE AUDIO -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 uppercase">7. Sistema de Audio y Práctica</h2>
+            <p class="text-gray-700">Utiliza los botones de audio 🔊 en cada sección para escuchar la pronunciación nativa. Recuerda que la repetición activa es fundamental. <em>¡Ascolta e ripeti! <span class="traduccion-pequena">(¡Escucha y repite!)</span></em></p>
+        </section>
+
+        <!-- 8. PRONUNCIACIÓN -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 uppercase">8. Pronunciación: Las Consonantes `S` vs `Z`</h2>
+            <div class="nota-dica">
+                <p>La distinción entre los sonidos de `s` y `z` es muy importante en italiano y puede cambiar el significado de las palabras.</p>
+                <ul class="space-y-3 mt-4 text-sm">
+                    <li><strong>S (Sonora, /z/):</strong> Vibran las cuerdas vocales. Es el sonido de "z" en la palabra inglesa "zoo" o la "s" en la palabra "mismo" (antes de m). Generalmente ocurre entre dos vocales.
+                        <ul class="list-disc list-inside ml-4 mt-1">
+                            <li>Ej: ca<strong>s</strong>a, ro<strong>s</strong>a, u<strong>s</strong>anza, pre<strong>s</strong>entare.</li>
+                        </ul>
+                    </li>
+                    <li><strong>Z (Sorda, /ts/):</strong> No vibra. Es un sonido rápido y seco, como en "pi<strong>zz</strong>a".
+                        <ul class="list-disc list-inside ml-4 mt-1">
+                            <li>Ej: sta<strong>z</strong>ione, informa<strong>z</strong>ione, gra<strong>z</strong>ie, poli<strong>z</strong>ia.</li>
+                        </ul>
+                    </li>
+                    <li><strong>Z (Sonora, /dz/):</strong> Vibra. Es un sonido más fuerte, como en "<strong>z</strong>ero".
+                        <ul class="list-disc list-inside ml-4 mt-1">
+                            <li>Ej: <strong>z</strong>ero, a<strong>z</strong>zurro, pran<strong>z</strong>o, organi<strong>zz</strong>are.</li>
+                        </ul>
+                    </li>
+                </ul>
+                <p class="mt-4 text-sm font-semibold">Prestar atención a esta diferencia, especialmente entre la `s` sonora y la `z` sonora, ayudará mucho en tu pronunciación. Compara `chiese` (él pidió) con `chiese` (iglesias).</p>
+            </div>
+        </section>
+
+        <!-- 9. EXPRESIONES CULTURALES -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 uppercase">9. Expresiones Culturales: La Burocrazia</h2>
+            <div class="bloco-cultural text-justify text-sm">
+                <p>Cualquiera que necesite resolver algo en Italia pronto aprende sobre la famosa "burocrazia". El país es conocido por tener un sistema administrativo complejo, con muchas reglas, formularios (<em>moduli</em>) y sellos (<em>marche da bollo</em>). Tareas que en otros lugares son simples, como abrir una cuenta bancaria o registrar un contrato, aquí pueden exigir tiempo y paciencia. "Si deve fare una lunga fila" (se debe hacer una larga fila) es una frase común. Sin embargo, esta complejidad también nace de un deseo de regular y proteger los derechos de los ciudadanos. Lidiar con la burocracia se ve como un rito de iniciación para quien vive en el país. El consejo que se da a todos es siempre el mismo: "Bisogna avere pazienza" (Hay que tener paciencia).</p>
+            </div>
+        </section>
+
+        <!-- 10. RESUMEN -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 uppercase">10. Resumen de la Clase 📑</h2>
+            <ul class="list-disc list-inside space-y-2 text-gray-700 text-sm">
+                <li>La <strong>forma impersonal con "si"</strong> se usa para hablar de reglas, costumbres y generalidades.</li>
+                <li>La estructura es <strong>si + verbo en 3ª persona</strong>. El verbo concuerda con el objeto directo, si lo hay (<em>Si vende la casa / Si vendono le case</em>).</li>
+                <li>Con verbos reflexivos, se usa la estructura <strong>ci si + verbo</strong> (<em>Ci si sveglia tardi</em>).</li>
+                <li>En los tiempos compuestos, el auxiliar es siempre <strong>essere</strong>.</li>
+            </ul>
+        </section>
+
+        <!-- 11. DESAFÍO -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100 text-center">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 uppercase tracking-wider">11. Desafío de la Clase 🚀</h2>
+            <p class="text-gray-700 mb-6 leading-relaxed max-w-3xl mx-auto">
+                Describe 3 costumbres o reglas de tu país usando la forma impersonal con "si". Intenta usar un verbo intransitivo, uno transitivo y uno reflexivo. Ejemplo: <em>"In Brasile, di solito si pranza a mezzogiorno. A carnevale, si indossano costumi colorati. Ci si diverte molto durante le feste."</em>.
+            </p>
+            <div class="text-[#CD212A] font-bold text-3xl mb-2">¡In bocca al lupo!</div>
+        </section>
+
+        <!-- GABARITO FINAL -->
+        <section class="bg-gray-800 text-white p-8 rounded-xl shadow-lg border-t-4 border-[#3498db]">
+            <h2 class="text-xl font-bold text-[#3498db] mb-4 uppercase tracking-widest text-center md:text-left">Solucionario / Gabarito</h2>
+            <div class="gabarito-section text-gray-800 p-4 rounded-md">
+                <h4 class="font-bold mb-2">Sección 5: Texto para Análisis</h4>
+                <p class="mb-4">Respuesta correcta: <strong>B</strong> (Se bebe algo en compañía y se comen aperitivos ofrecidos por el bar.)</p>
+                <h4 class="font-bold mb-2">Sección 6: Ejercicios de Fijación</h4>
+                <ol class="list-decimal list-inside space-y-1">
+                    <li>La domenica si va al mare.</li>
+                    <li>si mangiano</li>
+                    <li>Ci si sveglia presto.</li>
+                    <li>Si dice che domani farà caldo.</li>
+                    <li>si cercano</li>
+                    <li>Si deve rispettare la legge.</li>
+                    <li>Come si arriva alla piazza principale?</li>
+                    <li>si è bevuto</li>
+                    <li>In Italia ci si veste con eleganza.</li>
+                    <li>Non si può entrare senza biglietto.</li>
+                </ol>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="max-w-6xl mx-auto mt-12 mb-10 text-center text-sm text-gray-500">
+        <a href="https://espaco-liberdade.github.io/ESP-ITA" class="inline-block bg-[#3498db] text-white px-10 py-4 rounded-full font-bold shadow-lg hover:bg-[#2980b9] transition-all transform hover:-translate-y-1 mb-4">
+            Volver al Menú Principal
+        </a>
+        <p>© 2024 Pasaporte Italiano - Clase 34</p>
+    </footer>
+
+    <!-- SCRIPT DE AUDIO -->
+    <script>
+        let voices = [];
+        function loadVoices() {
+            voices = speechSynthesis.getVoices();
+        }
+        if (speechSynthesis.onvoiceschanged !== undefined) {
+            speechSynthesis.onvoiceschanged = loadVoices;
+        }
+        loadVoices();
+
+        function playAudio(text) {
+            speechSynthesis.cancel();
+            const utterance = new SpeechSynthesisUtterance(text);
+            utterance.lang = 'it-IT';
+            utterance.rate = 0.85;
+
+            const voice =
+                voices.find(v => v.lang === 'it-IT' && !v.localService && /Google|Premium|Enhanced|Siri/i.test(v.name)) ||
+                voices.find(v => v.lang === 'it-IT') ||
+                voices.find(v => v.lang.startsWith('it'));
+
+            if (voice) utterance.voice = voice;
+            speechSynthesis.speak(utterance);
+        }
+    </script>
+</body>
+</html>
